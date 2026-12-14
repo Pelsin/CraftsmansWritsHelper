@@ -7,7 +7,7 @@ World of Warcraft Forever addon. Lists every Craftsman's Writ and checks Auction
 - Shows each writ with its required items, reward, cost and profit
 - Green / red marker for profitable / unprofitable writs
 - Estimated total profit, overall and per zone
-- Buy button per item, never buys more than needed
+- Buy button per item
 - Re-checks the price if a buy fails or the price changed
 - Tracks bought items, including ones still in the mailbox
 - Detects writs you've already turned in
