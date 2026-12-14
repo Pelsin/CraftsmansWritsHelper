@@ -1,0 +1,5 @@
+package-as: CraftsmansWritsHelper
+
+ignore:
+  - README.md
+  - media/logo.png
