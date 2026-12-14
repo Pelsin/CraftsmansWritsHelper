@@ -3,7 +3,7 @@
 ## Notes: Compares Craftsman's Writ rewards with Auction House prices and buys what you need.
 ## Author: Pelsin
 ## Version: @project-version@
-## X-Curse-Project-ID: 123456
+## X-Curse-Project-ID: 1874794
 ## IconTexture: Interface\Icons\INV_Misc_Note_01
 ## SavedVariables: CraftsmansWritsHelperDB
 
